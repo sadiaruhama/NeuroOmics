@@ -225,15 +225,7 @@ NeuroOmics
 
 ---
 
-# 🚀 Running the Project
 
-```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME.git
-
-cd YOUR_REPO_NAME
-
-pip install -r requirements.txt
-```
 
 Start Spark
 
