@@ -193,35 +193,8 @@ The framework generates:
 
 ---
 
-# 📂 Repository Structure
 
-```text
-NeuroOmics
-│
-├── data/
-│
-├── notebooks/
-│
-├── preprocessing/
-│
-├── models/
-│
-├── clustering/
-│
-├── fusion/
-│
-├── explainability/
-│
-├── recommendation/
-│
-├── results/
-│
-├── figures/
-│
-├── README.md
-│
-└── requirements.txt
-```
+
 
 ---
 
